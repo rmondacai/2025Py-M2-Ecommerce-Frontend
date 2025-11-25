@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta tags esenciales -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luzzo Moda - Poleras de lujo para hombre en algodón pima 100%. Diseños premium, confort y estilo sofisticado.">
+    <meta name="keywords" content="moda, poleras de lujo, algodón pima, hombre, estilo premium">
+    <meta name="author" content="Luzzo Moda">
+
+    <title>Luzzo Moda - Poleras de lujo</title>
+
+    <!-- CSS de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- ========== HEADER Y NAVEGACIÓN ========== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-shirt me-2"></i>
+                    <span class="brand-name">Luzzo Moda</span>
+                </a>
+
+                <!-- Botón de menú para el móvil -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                <i class="fas fa-home me-1"></i>Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">
+                                <i class="fas fa-users me-1"></i>Nosotros
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">
+                                <i class="fas fa-envelope me-1"></i>Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#carritoModal">
+                                <i class="fas fa-shopping-cart me-1"></i>Carrito
+                                <span class="badge bg-danger rounded-pill ms-1" id="carrito-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== CONTENIDO PRINCIPAL ========== -->
+    <main>
+
+        <!-- Sección principal (hero) -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="hero-title" data-aos="fade-up">Bienvenido a Luzzo Moda</h1>
+                        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
+                            Poleras de lujo para hombre en algodón pima 100%. Confort superior, detalles premium y envíos gratis sobre $50.000.
+                        </p>
+                        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+                            <a href="#productos" class="btn btn-primary btn-lg me-3 smooth-scroll">
+                                <i class="fas fa-shopping-bag me-2"></i>Ver Poleras
+                            </a>
+                            <a href="Nosotros.html" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-info-circle me-2"></i>Conoce más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de productos -->
+        <section id="productos" class="productos-section py-5">
+            <div class="container">
+
+                <!-- Encabezado de la sección -->
+                <div class="row mb-5">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h2 class="section-title">Nuestros Productos Destacados</h2>
+                        <p class="section-subtitle">Descubre nuestra colección de poleras pima premium</p>
+                        <div class="title-divider mx-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Grilla de productos -->
+                                <div class="row g-4">
+
+                    <!-- Producto 1: Polera Pima Clásica Blanca -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="1">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-blanca.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Clásica Blanca">
+                                <div class="product-badge">Destacado</div>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Clásica Blanca</h5>
+                                <p class="product-price">$34.990 <span class="text-muted text-decoration-line-through fs-6">$42.990</span></p>
+                                <p class="card-text flex-grow-1">
+                                    algodón pima 100% de gramaje premium. Corte clásico, cuello redondo reforzado y costuras invisibles.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="ms-2 text-muted">(127)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=1" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Clásica Blanca" data-price="34990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 2: Polera Pima Negra Minimal -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="2">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-negra.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Negra Minimal">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Negra Minimal</h5>
+                                <p class="product-price">$29.990</p>
+                                <p class="card-text flex-grow-1">
+                                    Corte slim fit, tacto ultra suave y color negro profundo. Ideal para looks minimalistas y elegantes.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span class="ms-2 text-muted">(89)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=2" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Negra Minimal" data-price="29990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3: Polera Pima Rayas Marinas -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="3">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-rayas.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Rayas Marinas">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Rayas Marinas</h5>
+                                <p class="product-price">$34.990</p>
+                                <p class="card-text flex-grow-1">
+                                    Diseño navy de rayas finas, cuello acanalado y algodón pima peinado para máxima suavidad.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span class="ms-2 text-muted">(203)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=3" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Rayas Marinas" data-price="34990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 4: Polera Pima Oversize Arena -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="4">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-oversize.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Oversize Arena">
+                                <div class="product-badge badge-new">Nuevo</div>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Oversize Arena</h5>
+                                <p class="product-price">$29.990</p>
+                                <p class="card-text flex-grow-1">
+                                    Corte relajado oversize, tono arena versátil y tejido pima de caída impecable.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="ms-2 text-muted">(156)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=4" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Oversize Arena" data-price="29990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 5: Polera Pima Cuello Henley -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="5">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-henley.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Cuello Henley">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Cuello Henley</h5>
+                                <p class="product-price">$34.990</p>
+                                <p class="card-text flex-grow-1">
+                                    Tres botones de nácar, tapeta reforzada y textura pima aireada. Equilibrio perfecto entre casual y elegante.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span class="ms-2 text-muted">(94)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=5" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Cuello Henley" data-price="34990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 6: Polera Pima Verde Oliva -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card product-card h-100" data-product-id="6">
+                            <div class="product-image-wrapper">
+                                <img src="assets/img/polera-oliva.jpg"
+                                     class="card-img-top"
+                                     alt="Polera Pima Verde Oliva">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Polera Pima Verde Oliva</h5>
+                                <p class="product-price">$29.990</p>
+                                <p class="card-text flex-grow-1">
+                                    Tono oliva profundo, tacto mantequilla y costuras planas para cero roce. Ideal para diario con estilo.
+                                </p>
+                                <div class="product-rating mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="ms-2 text-muted">(67)</span>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <a href="producto.html?id=6" class="btn btn-outline-primary">
+                                        <i class="fas fa-eye me-2"></i>Ver más
+                                    </a>
+                                    <button class="btn btn-primary btn-add-cart" data-name="Polera Pima Verde Oliva" data-price="29990">
+                                        <i class="fas fa-cart-plus me-2"></i>Agregar al Carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> <!-- Fin de la grilla de productos -->
+            </div>
+        </section>
+
+        <!-- Sección de ventajas -->
+        <section class="features-section py-5 bg-light">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4 text-center">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h4>Envío Gratis</h4>
+                            <p>En pedidos sobre $50.000</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Calidad pima 100%</h4>
+                            <p>Algodón pima certificado en todas las poleras</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>Asesoría Personalizada</h4>
+                            <p>Te ayudamos a elegir tu fit ideal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== PIE DE página ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                                <!-- Columna de información -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-shirt me-2"></i>Luzzo Moda
+                    </h5>
+                    <p class="footer-text">
+                        Moda de lujo en algodón pima para hombre. Calidad garantizada desde 2024.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna de enlaces rápidos -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Enlaces rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="index.html#productos" class="smooth-scroll">Poleras</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna de contacto -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contacto</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            Av. Estilo 123, Santiago
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            +56 9 1234 5678
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            contacto@luzzomoda.cl
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna de newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p class="footer-text">Suscríbete para recibir ofertas exclusivas</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Tu email"
+                                   required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>            <!-- Derechos de autor -->
+            <div class="row mt-4 pt-4 border-top border-secondary">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright mb-0">
+                        &copy; 2024 Luzzo Moda. Todos los derechos reservados.
+                        | Desarrollado como proyecto del Bootcamp Full Stack Python - Módulo 2
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== MODAL CARRITO ========== -->
+    <div class="modal fade" id="carritoModal" tabindex="-1" aria-labelledby="carritoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="carritoModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>Mi Carrito de Compras
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismáss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="carrito-items">
+                        <div class="text-center py-5 text-muted">
+                            <i class="fas fa-shopping-cart fa-3x mb-3"></i>
+                            <p>Tu carrito está vacío</p>
+                            <p class="small">¡Agrega productos increíbles!</p>
+                        </div>
+                    </div>
+                    <div id="carrito-total" class="d-none">
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h4>Total:</h4>
+                            <h4 class="text-primary" id="total-precio">$0.00</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismáss="modal">
+                        Seguir Comprando
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btn-checkout">
+                        <i class="fas fa-credit-card me-2"></i>Proceder al Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container para notificaciones -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <i class="fas fa-check-circle me-2"></i>
+                    <span id="toast-mássage">Producto agregado al carrito</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismáss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <!-- JS de Bootstrap Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery 3.6 -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- JavaScript personalizado -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

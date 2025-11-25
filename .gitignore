@@ -1,0 +1,6 @@
+# Ignorar archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar configuración local de editores (si llega a aparecer)
+.vscode/

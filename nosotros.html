@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Meta tags esenciales -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Conoce más sobre Luzzo Moda, nuestra másión y nuestro equipo de expertos en moda.">
+    <meta name="keywords" content="Luzzo Moda, sobre Nosotros, equipo, másión, visión">
+    <meta name="author" content="Luzzo Moda">
+
+    <title>Luzzo Moda - Nosotros</title>
+
+    <!-- CSS de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER Y NAVEGACIÓN ========== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-shirt me-2"></i>
+                    <span class="brand-name">Luzzo Moda</span>
+                </a>
+
+                <!-- Botón de menú para el móvil -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home me-1"></i>Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="nosotros.html">
+                                <i class="fas fa-users me-1"></i>Nosotros
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">
+                                <i class="fas fa-envelope me-1"></i>Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#carritoModal">
+                                <i class="fas fa-shopping-cart me-1"></i>Carrito
+                                <span class="badge bg-danger rounded-pill ms-1" id="carrito-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== CONTENIDO PRINCIPAL ========== -->
+    <main>
+
+        <!-- Encabezado de la página -->
+        <section class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h1 class="page-title">Sobre Nosotros</h1>
+                        <p class="page-subtitle">Conoce nuestra historia, másión y al equipo detrás de Luzzo Moda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Quiénes Somás -->
+        <section class="about-section py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <!-- Imagen -->
+                    <div class="col-lg-6">
+                        <div class="about-image">
+                            <img src="assets/img/fabrica-pima.jpg" alt="Fábrica de algodón pima en Perú"
+                                class="img-fluid rounded shadow">
+                        </div>
+                    </div>
+
+                    <!-- Texto -->
+                    <div class="col-lg-6">
+                        <div class="about-content">
+                            <h2 class="section-title mb-4">
+                                <i class="fas fa-building me-2 text-primary"></i>
+                                ¿Quiénes Somos?
+                            </h2>
+                            <p class="lead mb-4">
+                                Luzzo Moda nace desde una premisa clara: llevar a tu clóset prendas de alta calidad,
+                                donde el protagonista sea el algodón pima y los materiales premium. Nos enfocamos en
+                                crear ropa que combine suavidad, durabilidad y un acabado impecable, para que cada
+                                prenda se sienta diferente desde el primer uso y mantenga su estándar con el paso del
+                                tiempo.
+                            </p>
+                            <p>
+                                Trabajamos con algodón pima por su textura superior, su resistencia al desgaste y su
+                                excelente comportamiento en el color y la forma. A partir de este material desarrollamos
+                                básicos elevados, prendas urbanas y piezas de uso diario que lucen sofisticadas sin
+                                perder comodidad. Cuidamos el diseño, el fit y la confección en cada detalle para que
+                                nuestras poleras, polerones y otras prendas se sientan tan bien como se ven.
+                            </p>
+                            <p>
+                                En Luzzo Moda entendemos la ropa como una inversión en tu imagen y en tu confort. Por
+                                eso priorizamos procesos responsables, proveedores de confianza y colecciones pensadas
+                                para durar, no para pasar de moda en una temporada. Queremos que, cuando elijas Luzzo,
+                                sepas que estás vistiendo prendas de alta calidad, creadas para acompañarte en tu día a
+                                día con estilo, consistencia y personalidad.
+                            </p>
+
+                            <!-- Datos destacados -->
+                            <div class="row mt-4 g-3">
+                                <div class="col-6 col-md-4">
+                                    <div class="stat-box text-center">
+                                        <h3 class="text-primary mb-0">5000+</h3>
+                                        <p class="small mb-0">Clientes Felices</p>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <div class="stat-box text-center">
+                                        <h3 class="text-primary mb-0">500+</h3>
+                                        <p class="small mb-0">prendas</p>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <div class="stat-box text-center">
+                                        <h3 class="text-primary mb-0">98%</h3>
+                                        <p class="small mb-0">Satisfacción</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de másión y visión -->
+        <section class="mássion-section py-5 bg-light">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- Nuestra másión -->
+                    <div class="col-lg-6">
+                        <div class="mássion-card h-100">
+                            <div class="mássion-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3 class="mb-3">
+                                <i class="fas fa-rocket me-2 text-primary"></i>
+                                Nuestra másión
+                            </h3>
+                            <p>
+                                Proveer moda de vanguardia accesible para todos, combinando
+                                prendas de calidad premium con precios competitivos y un servicio
+                                al cliente excepcional.
+                            </p>
+                            <p>
+                                Nos comprometemás a:
+                            </p>
+                            <ul class="mássion-list">
+                                <li>
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Ofrecer solo prendas probados y verificados
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Mantener precios justos y competitivos
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Garantizar envíos rápidos y seguros
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Brindar soporte técnico especializado
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Nuestra visión -->
+                    <div class="col-lg-6">
+                        <div class="mássion-card h-100">
+                            <div class="mássion-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3 class="mb-3">
+                                <i class="fas fa-lightbulb me-2 text-primary"></i>
+                                Nuestra visión
+                            </h3>
+                            <p>
+                                Ser la tienda online de moda más confiable de Latinoamérica,
+                                reconocida por nuestra excelencia en servicio, variedad de prendas
+                                y compromáso con la satisfacción del cliente.
+                            </p>
+                            <p>
+                                Aspiramás a:
+                            </p>
+                            <ul class="mássion-list">
+                                <li>
+                                    <i class="fas fa-star text-warning me-2"></i>
+                                    Expandir nuestro catálogo constantemente
+                                </li>
+                                <li>
+                                    <i class="fas fa-star text-warning me-2"></i>
+                                    Crear una comunidad tech apasionada
+                                </li>
+                                <li>
+                                    <i class="fas fa-star text-warning me-2"></i>
+                                    Innovar en experiencia de compra online
+                                </li>
+                                <li>
+                                    <i class="fas fa-star text-warning me-2"></i>
+                                    Liderar en sostenibilidad y responsabilidad
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Nuestro Equipo -->
+        <section class="teamásection py-5">
+            <div class="container">
+
+                <!-- Encabezado de la sección -->
+                <div class="row mb-5">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h2 class="section-title">Nuestro Equipo</h2>
+                        <p class="section-subtitle">
+                            Conoce a las personas apasionadas que hacen posible Luzzo Moda
+                        </p>
+                        <div class="title-divider mx-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Tarjetas del equipo -->
+                <div class="row g-4">
+
+                    <!-- Integrante 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="team-card text-center">
+                            <div class="team-image-wrapper">
+                                <img src="https://via.placeholder.com/300x300/1a1a2e/ffffff?text=Carlos+M"
+                                    alt="Carlos Méndez" class="team-image">
+                                <div class="team-overlay">
+                                    <div class="teamásocial">
+                                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-info">
+                                <h4 class="team-name">Carlos Méndez</h4>
+                                <p class="team-role text-primary">CEO & Fundador</p>
+                                <p class="team-description">
+                                    Apasionado por la moda con 10+ años de experiencia en retail moda.
+                                    Gamer de corazón y visiónario de Luzzo Moda.
+                                </p>
+                                <div class="teamáskills">
+                                    <span class="skill-badge">Liderazgo</span>
+                                    <span class="skill-badge">E-commerce</span>
+                                    <span class="skill-badge">Pima</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Integrante 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="team-card text-center">
+                            <div class="team-image-wrapper">
+                                <img src="https://via.placeholder.com/300x300/16213e/ffffff?text=Sofia+R"
+                                    alt="Sofía Rodríguez" class="team-image">
+                                <div class="team-overlay">
+                                    <div class="teamásocial">
+                                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-info">
+                                <h4 class="team-name">Sofía Rodríguez</h4>
+                                <p class="team-role text-primary">Directora de Operaciones</p>
+                                <p class="team-description">
+                                    Experta en logística y servicio al cliente. Garantiza que cada pedido
+                                    llegue perfecto y a tiempo.
+                                </p>
+                                <div class="teamáskills">
+                                    <span class="skill-badge">Logística</span>
+                                    <span class="skill-badge">Servicio</span>
+                                    <span class="skill-badge">Gestión</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Integrante 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="team-card text-center">
+                            <div class="team-image-wrapper">
+                                <img src="https://via.placeholder.com/300x300/0f3460/ffffff?text=Javier+P"
+                                    alt="Javier Pinto" class="team-image">
+                                <div class="team-overlay">
+                                    <div class="teamásocial">
+                                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-info">
+                                <h4 class="team-name">Javier Pinto</h4>
+                                <p class="team-role text-primary">Especialista Técnico</p>
+                                <p class="team-description">
+                                    Ingeniero en sistemás con expertise en hardware. Selecciona y prueba
+                                    cada prenda que ofrecemás.
+                                </p>
+                                <div class="teamáskills">
+                                    <span class="skill-badge">Hardware</span>
+                                    <span class="skill-badge">Testing</span>
+                                    <span class="skill-badge">Soporte</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción -->
+        <section class="cta-section py-5 bg-primary text-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="mb-3">¿Listo para mejorar tu setup?</h2>
+                        <p class="lead mb-lg-0">
+                            Explora nuestro catálogo y descubre la moda que necesitas
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="index.html#prendas" class="btn btn-light btn-lg">
+                            <i class="fas fa-shopping-bag me-2"></i>Ver prendas
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== PIE DE página ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Columna de información -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-shirt me-2"></i>Luzzo Moda
+                    </h5>
+                    <p class="footer-text">
+                        Moda de lujo en algodón pima para hombre. Calidad garantizada desde 2024.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna de enlaces rápidos -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Enlaces rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="index.html#prendas" class="smooth-scroll">Poleras</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna de contacto -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contacto</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            Av. Estilo 123, Santiago
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            +56 9 1234 5678
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            contacto@luzzomoda.cl
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna de newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p class="footer-text">Suscríbete para recibir ofertas exclusivas</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Tu email" required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div> <!-- Derechos de autor -->
+                <div class="row mt-4 pt-4 border-top border-secondary">
+                    <div class="col-12 text-center">
+                        <p class="footer-copyright mb-0">
+                            &copy; 2024 Luzzo Moda. Todos los derechos reservados.
+                            | Desarrollado como proyecto del Bootcamp Full Stack Python - Módulo 2
+                        </p>
+                    </div>
+                </div>
+            </div>
+    </footer>
+
+    <!-- ========== MODAL CARRITO ========== -->
+    <div class="modal fade" id="carritoModal" tabindex="-1" aria-labelledby="carritoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="carritoModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>Mi Carrito de Compras
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismáss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="carrito-items">
+                        <div class="text-center py-5 text-muted">
+                            <i class="fas fa-shopping-cart fa-3x mb-3"></i>
+                            <p>Tu carrito está vacío</p>
+                            <p class="small">¡Agrega prendas increíbles!</p>
+                        </div>
+                    </div>
+                    <div id="carrito-total" class="d-none">
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h4>Total:</h4>
+                            <h4 class="text-primary" id="total-precio">$0.00</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismáss="modal">
+                        Seguir Comprando
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btn-checkout">
+                        <i class="fas fa-credit-card me-2"></i>Proceder al Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor de notificaciones tipo toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <i class="fas fa-check-circle me-2"></i>
+                    <span id="toast-mássage">prenda agregado al carrito</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismáss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <!-- JS de Bootstrap Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery 3.6 -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- JavaScript personalizado -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta tags esenciales -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contáctanos en Luzzo Moda. Poleras de lujo en algodón pima 100% con asesoría personalizada.">
+    <title>Luzzo Moda - Contacto</title>
+
+    <!-- CSS de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Iconos de Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- ========== HEADER Y NAVEGACIÓN ========== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-shirt me-2"></i>
+                    <span class="brand-name">Luzzo Moda</span>
+                </a>
+                <!-- Botón de menú para el móvil -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home me-1"></i>Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">
+                                <i class="fas fa-users me-1"></i>Nosotros
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contacto.html">
+                                <i class="fas fa-envelope me-1"></i>Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#carritoModal">
+                                <i class="fas fa-shopping-cart me-1"></i>Carrito
+                                <span class="badge bg-danger rounded-pill ms-1" id="carrito-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h1 class="page-title">Contacto</h1>
+                        <p class="page-subtitle">Escríbenos para asesorarte con tu siguiente polera pima</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-6 contact-info">
+                        <div class="mission-card h-100">
+                            <h3 class="mb-3">
+                                <i class="fas fa-headset me-2 text-primary"></i>Atención Luzzo Moda
+                            </h3>
+                            <p>Estamos listos para ayudarte a elegir tu fit, color y talla ideal en algodón pima 100%.</p>
+                            <ul class="footer-contact">
+                                <li><i class="fas fa-map-marker-alt me-2"></i>Av. Estilo 123, Santiago</li>
+                                <li><i class="fas fa-phone me-2"></i>+56 9 1234 5678</li>
+                                <li><i class="fas fa-envelope me-2"></i>contacto@luzzomoda.cl</li>
+                                <li><i class="fas fa-clock me-2"></i>Lunes a Viernes: 9:00 - 18:00</li>
+                                <li><i class="fas fa-box-open me-2"></i>Envíos en 24h en RM y 48h regiones</li>
+                            </ul>
+                            <div class="social-links mt-3">
+                                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                                <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                                <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="mission-card h-100">
+                            <h3 class="mb-3">
+                                <i class="fas fa-paper-plane me-2 text-primary"></i>Envíanos un mensaje
+                            </h3>
+                            <form class="row g-3" id="contact-form">
+                                <div class="col-12">
+                                    <label class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" name="nombre" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" name="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Mensaje</label>
+                                    <textarea class="form-control" rows="4" name="mensaje" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Enviar
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== PIE DE PÁGINA ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Columna de información -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-shirt me-2"></i>Luzzo Moda
+                    </h5>
+                    <p class="footer-text">
+                        Moda de lujo en algodón pima para hombre. Calidad garantizada desde 2024.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna de enlaces rápidos -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Enlaces rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="index.html#productos" class="smooth-scroll">Poleras</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna de contacto -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contacto</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            Av. Estilo 123, Santiago
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            +56 9 1234 5678
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            contacto@luzzomoda.cl
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna de newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p class="footer-text">Suscríbete para recibir ofertas exclusivas</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Tu email"
+                                   required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Derechos de autor -->
+            <div class="row mt-4 pt-4 border-top border-secondary">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright mb-0">
+                        &copy; 2024 Luzzo Moda. Todos los derechos reservados.
+                        | Desarrollado como proyecto del Bootcamp Full Stack Python - Módulo 2
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== MODAL CARRITO ========== -->
+    <div class="modal fade" id="carritoModal" tabindex="-1" aria-labelledby="carritoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="carritoModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>Mi Carrito de Compras
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="carrito-items">
+                        <div class="text-center py-5 text-muted">
+                            <i class="fas fa-shopping-cart fa-3x mb-3"></i>
+                            <p>Tu carrito está vacío</p>
+                            <p class="small">¡Agrega poleras increíbles!</p>
+                        </div>
+                    </div>
+                    <div id="carrito-total" class="d-none">
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h4>Total:</h4>
+                            <h4 class="text-primary" id="total-precio">$0.00</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Seguir Comprando
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btn-checkout">
+                        <i class="fas fa-credit-card me-2"></i>Proceder al Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container para notificaciones -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <i class="fas fa-check-circle me-2"></i>
+                    <span id="toast-message">Producto agregado al carrito</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <!-- JS de Bootstrap Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery 3.6 -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- JavaScript personalizado -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
