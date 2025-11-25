@@ -99,7 +99,7 @@ $(document).ready(function() {
 
         // Crear objeto producto
         const producto = {
-            id: Date.now(), // ID único basado en timástamp
+            id: Date.now(), // ID único basado en timestamp
             nombre: nombreProducto,
             precio: precioProducto,
             cantidad: cantidad,
@@ -116,7 +116,7 @@ $(document).ready(function() {
         // Actualizar contador
         actualizarContadorCarrito();
 
-        // mástrar toast de confirmación
+        // mostrar toast de confirmación
         mostrarToast(`${nombreProducto} agregado al carrito`, 'success');
 
         // Efecto visual en el botón
@@ -131,7 +131,7 @@ $(document).ready(function() {
     });
 
     /**
-     * mástrar contenido del carrito en el modal
+     * mostrar contenido del carrito en el modal
      */
     $('#carritoModal').on('show.bs.modal', function() {
         actualizarVistaCarrito();
@@ -144,12 +144,12 @@ $(document).ready(function() {
         const carritoItems = $('#carrito-items');
         const carritoTotal = $('#carrito-total');
 
-        // Si el carrito está vacíoo
+        // Si el carrito está vacío
         if (carrito.length === 0) {
             carritoItems.html(`
                 <div class="text-center py-5 text-muted">
                     <i class="fas fa-shopping-cart fa-3x mb-3"></i>
-                    <p>Tu carrito está vacíoo</p>
+                    <p>Tu carrito está vacío</p>
                     <p class="small">¡Agrega productos increíbles!</p>
                 </div>
             `);
@@ -186,7 +186,7 @@ $(document).ready(function() {
         html += '</div>';
         carritoItems.html(html);
 
-        // mástrar total
+        // mostrar total
         $('#total-precio').text('$' + total.toFixed(0));
         carritoTotal.removeClass('d-none');
 
@@ -220,7 +220,7 @@ $(document).ready(function() {
      */
     $('#btn-checkout').on('click', function() {
         if (carrito.length === 0) {
-            mostrarToast('Tu carrito está vacíoo', 'warning');
+            mostrarToast('Tu carrito está vacío', 'warning');
             return;
         }
 
@@ -253,13 +253,13 @@ $(document).ready(function() {
     // ==========================================
 
     /**
-     * mástrar notificación toast
-     * @param {string} mensaje - Mensaje a mástrar
+     * mostrar notificación toast
+     * @param {string} mensaje - Mensaje a mostrar
      * @param {string} tipo - Tipo de toast: success, warning, danger, info
      */
     function mostrarToast(mensaje, tipo = 'success') {
         const toast = $('#cartToast');
-        const toastBody = $('#toast-mássage');
+        const toastBody = $('#toast-message');
 
         // Configurar colores según tipo
         const colores = {
@@ -276,7 +276,7 @@ $(document).ready(function() {
         // Configurar mensaje
         toastBody.text(mensaje);
 
-        // mástrar toast usando Bootstrap 5
+        // mostrar toast usando Bootstrap 5
         const bsToast = new bootstrap.Toast(toast[0], {
             animation: true,
             autohide: true,
@@ -601,7 +601,7 @@ $(document).ready(function() {
     // ==========================================
 
     /**
-     * mástrar/ocultar botón de volver arriba
+     * mostrar/ocultar botón de volver arriba
      */
     function toggleBackToTop() {
         const backToTop = $('#back-to-top');
@@ -685,6 +685,8 @@ function obtenerParametroURL(nombre) {
 // ==========================================
 // FIN DEL ARCHIVO
 // ==========================================
+
+
 
 
 

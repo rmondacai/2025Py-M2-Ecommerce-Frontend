@@ -158,7 +158,7 @@ a:hover {
     animation: pulse 2s infinite;
 }
 
-@keyframás pulse {
+@keyframes pulse {
     0%, 100% {
         transform: scale(1);
     }
@@ -208,7 +208,7 @@ a:hover {
     animation: fadeInUp 1.2s ease-out;
 }
 
-@keyframás fadeInUp {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(30px);
@@ -534,11 +534,11 @@ a:hover {
 }
 
 /* Sección de másión */
-.mássion-section {
+.mission-section {
     background-color: var(--bg-light);
 }
 
-.mássion-card {
+.mission-card {
     background-color: var(--bg-white);
     padding: 2rem;
     border-radius: var(--radius-lg);
@@ -548,7 +548,7 @@ a:hover {
     overflow: hidden;
 }
 
-.mássion-card::before {
+.mission-card::before {
     content: '';
     position: absolute;
     top: 0;
@@ -558,30 +558,30 @@ a:hover {
     background: linear-gradient(180deg, var(--primary-color) 0%, var(--secondary-color) 100%);
 }
 
-.mássion-card:hover {
+.mission-card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-lg);
 }
 
-.mássion-icon {
+.mission-icon {
     font-size: 3rem;
     color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
-.mássion-list {
+.mission-list {
     list-style: none;
     padding-left: 0;
 }
 
-.mássion-list li {
+.mission-list li {
     margin-bottom: 0.75rem;
     display: flex;
     align-items: flex-start;
 }
 
 /* Sección del equipo */
-.teamásection {
+.team-section {
     background-color: var(--bg-white);
 }
 
@@ -632,7 +632,7 @@ a:hover {
     opacity: 1;
 }
 
-.teamásocial {
+.team-social {
     display: flex;
     gap: 1rem;
 }
@@ -678,7 +678,7 @@ a:hover {
     margin-bottom: 1rem;
 }
 
-.teamáskills {
+.team-skills {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
@@ -913,7 +913,7 @@ a:hover {
 /* ==========================================
    15. Animaciones
    ========================================== */
-@keyframás fadeIn {
+@keyframes fadeIn {
     from {
         opacity: 0;
     }
@@ -922,7 +922,7 @@ a:hover {
     }
 }
 
-@keyframás slideInUp {
+@keyframes slideInUp {
     from {
         opacity: 0;
         transform: translateY(30px);
@@ -933,7 +933,7 @@ a:hover {
     }
 }
 
-@keyframás slideInLeft {
+@keyframes slideInLeft {
     from {
         opacity: 0;
         transform: translateX(-30px);
@@ -944,7 +944,7 @@ a:hover {
     }
 }
 
-@keyframás slideInRight {
+@keyframes slideInRight {
     from {
         opacity: 0;
         transform: translateX(30px);
@@ -1115,7 +1115,7 @@ a:hover {
     animation: spin 1s linear infinite;
 }
 
-@keyframás spin {
+@keyframes spin {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
